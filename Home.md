@@ -1,6 +1,6 @@
 # LibOrbisPkg Wiki
 
-The LibOrbisPkg project consists of a C# Library and a set of tools for creating, manipulating and inspecting PS4 PKG files. Click on the headings for more details.
+The LibOrbisPkg project consists of a C# Library and a set of tools which utilize the library for creating, manipulating and inspecting PS4 PKG files. Click on the headings for more details.
 
 ## [The LibOrbisPkg Library](Library)
 
