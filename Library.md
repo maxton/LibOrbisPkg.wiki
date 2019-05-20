@@ -11,3 +11,5 @@ using LibOrbisPkg.Rif; // Classes for license.dat and license.info
 using LibOrbisPkg.SFO; // Classes for SFO files
 using LibOrbisPkg.Util; // Various helper functionality (Crypto, keys, file IO helper classes, etc)
 ```
+
+Note: the API is not yet stable, and is kind of clunky.
