@@ -13,3 +13,7 @@ PkgEditor is a GUI PKG tool for the PS4. It can open GP4, PKG, and SFO files. It
 ## [PkgTool](PkgTool)
 
 PkgTool is the command-line interface PS4 PKG tool. It has options to build and extract PKGs and PFS images, view PKG entries and extract and decrypt files and images from PKGs and PFS.
+
+## Information
+
+[PKG Information](PKG-Information)
