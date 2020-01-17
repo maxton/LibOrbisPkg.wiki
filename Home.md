@@ -2,6 +2,8 @@
 
 The LibOrbisPkg project consists of a C# Library and a set of tools which utilize the library for creating, manipulating and inspecting PS4 PKG files. Click on the headings for more details.
 
+To download PkgEditor, PkgTool, or LibOrbisPkg, visit the [AppVeyor artifacts page](https://ci.appveyor.com/project/maxton/liborbispkg/build/artifacts).
+
 ## [The LibOrbisPkg Library](Library)
 
 You can use this library to add PKG/SFO/RIF/GP4 functionality to your .NET application.
